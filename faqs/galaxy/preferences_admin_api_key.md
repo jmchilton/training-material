@@ -12,7 +12,7 @@ A quick way to get an API key is to create a new user on our local Galaxy server
 Galaxy admin accounts are specified as a comma-separated email list in the `admin_users` directive of `galaxy.yml` . If you have set up your Galaxy server using the [Galaxy Installation with Ansible]({% link topics/admin/tutorials/ansible-galaxy/tutorial.md %}) tutorial, this is set to `admin@example.org`.
 {% endif %}
 
-1. In your browser, open your Galaxy homepage{% if dev %}, [http://localhost:8080/](http://localhost:8080/){% endif %}
+1. In your browser, open your Galaxy homepage{% if include.dev %}, [http://localhost:8080/](http://localhost:8080/){% endif %}
 2. Log in, or register a new account, if it's the first time you're logging in
 3. Go to **Top bar -> *your username* -> Preferences -> Manage Galaxy API Key**
 4. If there is no current API key available, click on `Create a new key` to generate it
