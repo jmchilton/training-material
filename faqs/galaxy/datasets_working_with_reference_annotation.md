@@ -1,5 +1,5 @@
 ---
-title: Working with GFF GFT GTF2 GFF3 reference annotation
+title: Working with GFF GTF GTF2 GFF3 reference annotation
 area: datasets
 layout: faq
 box_type: tip
@@ -12,7 +12,7 @@ contributors: [jennaj, garimavs]
     - Content can overlap but is generally not understood by tools that are expecting just one of these specific formats. 
 - Best practices
     - The sequence identifiers must exactly match between reference annotation and reference genomes transcriptomes exomes.
-    - Most tools expect GFT format unless the tool form specifically notes otherwise.
+    - Most tools expect GTF format unless the tool form specifically notes otherwise.
         - Get the GTF version from the data providers if it is available.
         - If only GFF3 is available, you can attempt to transform it with the tool **gffread**.
     - Was GTF data detected as GFF during Upload? It probably has headers.

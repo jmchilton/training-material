@@ -17,7 +17,7 @@ contributors: [jennaj, garimavs]
 - [Custom genome]({% link faqs/galaxy/analysis_add_custom_build.md %}), transcriptome exome?
     - Only appropriate for smaller genomes (bacterial, viral, most insects).
     - Not appropriate for any mammalian genomes, or some plants/fungi.
-    - Sequence identifiers must be an exact match with all other inputs or expect problems. See **GFF GFT GFF3**.  
+    - Sequence identifiers must be an exact match with all other inputs or expect problems. See [Working with GFF GTF GTF2 GFF3 reference annotation]({% link faqs/galaxy/datasets_working_with_reference_annotation.md %}).
     - Formatting criteria:
         - All sequence identifiers must be unique.
         - ALL tools will require that there is no description content, only identifiers, in the fasta title line (“>” line). Use **NormalizeFasta** to remove the description (all content after the first whitespace) and wrap the sequences to 80 bases. 
