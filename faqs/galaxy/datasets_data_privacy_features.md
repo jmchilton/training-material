@@ -34,8 +34,7 @@ Below are three optional steps to setting private Histories, a user can make use
 
 3. Set the default privacy settings for new histories
 
-   - Click **user** button on top of the main channel for a dropdown {% icon galaxy-dropdown %}
-   - Click on the *preferences* under the dropdown {% icon galaxy-dropdown %}
+   - Go to **Top bar -> *your username* -> Preferences**
    - Select **Set Dataset Permissions for New Histories** icon {% icon cofest %}
    - Add a permission and click **save permission**
 

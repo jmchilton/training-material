@@ -14,6 +14,6 @@ Galaxy admin accounts are specified as a comma-separated email list in the `admi
 
 1. In your browser, open your Galaxy homepage{% if dev %}, [http://localhost:8080/](http://localhost:8080/){% endif %}
 2. Log in, or register a new account, if it's the first time you're logging in
-3. Go to `User -> Preferences` in the top menu bar, then click on `Manage API key`
+3. Go to **Top bar -> *your username* -> Preferences -> Manage API key**
 4. If there is no current API key available, click on `Create a new key` to generate it
 5. Copy your API key to somewhere convenient, you will need it throughout this tutorial
