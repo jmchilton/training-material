@@ -25,9 +25,9 @@ Below are three optional steps to setting private Histories, a user can make use
 
 2. Make all datasets in the current history private.
 
-   - Open the History Options galaxy-gear menu {% icon galaxy-gear %} at the top of your history panel
-   - Click the **Make Private** option in the dropdown menu available
-   - Sets the default settings for all new datasets in this history to private.
+   - Open the **History Options** menu {% icon galaxy-history-options %} at the top of your history panel and select **Share & Manage Access**
+   - Open the **Make Private** tab and click **Make History Private**
+   - This also sets the default settings for all new datasets in this history to private.
 
    ![gif of the process described above, in Galaxy](https://galaxyproject.org/learn/privacy-features/this-hist-priv-perm.gif)
 
