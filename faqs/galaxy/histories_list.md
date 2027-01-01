@@ -19,11 +19,6 @@ There are multiple ways in which you can view your histories:
    Click the "**Show all histories**" button within the Activity Bar on the left:
    ![Listing histories using Activity Bar]({% link shared/images/histories_list_via_activity_bar.svg %})
 
-3. Using "**Data**" drop-down:
-
-   Click the "**Data**" link on the top bar of Galaxy interface and select "**Histories**":
-   ![Listing histories using "Data" menu]({% link shared/images/histories_list_via_masthead.svg %})
-
 3. Using the **Multi-view**, which is best for moving datasets between histories:
 
    Click the {% icon galaxy-history-options %} menu, and select {% icon galaxy-multihistory %} **Show histories side-by-side**
@@ -32,4 +27,3 @@ There are multiple ways in which you can view your histories:
 
 <!-- Original drawing for histories_list.svg = https://docs.google.com/drawings/d/1fiMTFt4q1DwJllnxjddG0LA-XwKkxyXfPlOqUHteX_k/edit?usp=sharing -->
 <!-- Original drawing for histories_list_via_activity_bar.svg = https://docs.google.com/drawings/d/1YyUMe6hhhejhRaqFEBmG_NwUS_9VXFZY2uYSoUNlFwY/edit?usp=sharing -->
-<!-- Original drawing for histories_list_via_mesthead.svg = https://docs.google.com/drawings/d/1ReFUBwfVlbrKz0pJqY0xxnbb3EjRYJRzoq9bi1NqH-w/edit?usp=sharing -->
