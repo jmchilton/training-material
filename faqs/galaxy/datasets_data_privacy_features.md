@@ -33,9 +33,9 @@ Below are three optional steps to setting private Histories, a user can make use
 
 3. Set the default privacy settings for new histories
 
-   - Go to **Top bar -> *your username* -> Preferences**
-   - Select **Set Dataset Permissions for New Histories** icon {% icon cofest %}
-   - Add a permission and click **save permission**
+   - Go to **Top bar -> *your username* -> Preferences -> Set Dataset Permissions for New Histories**
+   - Turn **Make new datasets private** on or off. The change is saved immediately
+   - To choose the roles yourself, click **Show advanced options.**, select them, and click **Save Permissions**
 
    ![gif of the process described above, in Galaxy](https://galaxyproject.org/learn/privacy-features/new-hist-perm.gif)
 
