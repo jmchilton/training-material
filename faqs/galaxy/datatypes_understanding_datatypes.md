@@ -12,10 +12,7 @@ contributors: [jennaj, garimavs]
 - Dataset content can also be adjusted (tools: Data manipulation) and the expected [datatype detected]({% link faqs/galaxy/datasets_detect_datatype.md %}). Detected datatypes are the most reliable in most cases.
 - If a tool does not accept a dataset as valid input, it is not in the correct format with the correct datatype.
 - Once a dataset’s content matches the datatype, and that dataset is repeatedly used (example: Reference annotation) use that same dataset for all steps in an analysis or expect problems. This may mean rerunning prior tools if you need to make a correction. 
-- Tip: Not sure what datatypes a tool is expecting for an input?
-    1. Create a new empty history
-    2. Click on a tool from the tool panel
-    3. The tool form will list the accepted datatypes per input
+- Tip: Not sure what datatypes a tool is expecting for an input? Open the tool and click **accepted formats** under the input.
 - _Warning_: In some cases, tools will transform a dataset to a new datatype at runtime for you.
     - This is generally helpful, and best reserved for smaller datasets.
     - Why? This can also unexpectedly create hidden datasets that are near duplicates of your original data, only in a different format. 
