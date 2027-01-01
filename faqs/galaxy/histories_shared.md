@@ -10,10 +10,10 @@ contributors: [jennaj, garimavs]
 **To find shared histories**
 1. Select **Histories** from the **Activity Bar**
 2. Click on the **Histories shared with me** tab
-   - Published workflows are available from the **Public Histories** tab
+   - Published histories are available from the **Public Histories** tab
 
 **To work with shared histories:**
-1. Click on **view** {% icon galaxy-eye %} on the history item.
+1. Click on **View** on the history item.
 2. Preview the history to make sure it is the one you want
 3. Click on **Import this history** button at the top to make a copy under your own account
 
