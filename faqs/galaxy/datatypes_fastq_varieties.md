@@ -12,7 +12,7 @@ Nowadays, the most commonly used encoding scheme is sanger. In Galaxy, this is t
 
 **Be Careful: choosing the wrong encoding scheme can lead to incorrect results!**
 
-**Tip:** There are 2 Galaxy datatypes that have similar names, but are not the same, please make sure you `fastqsanger` and `fastqcssanger` (not the additional `cs`).
+**Tip:** There are 2 Galaxy datatypes that have similar names, but are not the same: `fastqsanger` and `fastqcssanger` (note the additional `cs`). Please make sure you pick `fastqsanger`.
 
 **Tip:** When in doubt, choose `fastqsanger`
 
