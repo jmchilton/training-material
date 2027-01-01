@@ -6,7 +6,7 @@ layout: faq
 contributors: [jennaj, garimavs]
 ---
 
-Deleted datasets and histories can be recovered by users as they are retained in Galaxy for a time period set by the instance administrator. Deleted datasets can be undeleted or permanently deleted within a History. _Links to show/hide deleted (and hidden) datasets are at the top of the History panel._
+Deleted datasets and histories can be recovered by users as they are retained in Galaxy for a time period set by the instance administrator. Deleted datasets can be undeleted or permanently deleted within a History. To show deleted or hidden datasets, click **Include deleted** (the trash counter) or **Include hidden** (the eye-slash counter) at the top of the History panel.
 
 - To review or adjust an individual dataset:
     1. Click on the name to expand it.
