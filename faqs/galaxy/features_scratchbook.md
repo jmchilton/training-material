@@ -8,7 +8,7 @@ contributors: [shiltemann,hexylena]
 
 If you would like to view two or more datasets at once, you can use the **Window Manager** feature in Galaxy:
   1. **Click** on the *Window Manager* icon {% icon galaxy-scratchbook%} on the top menu bar.
-     - You should see a little checkmark on the icon now
+     - The icon stays highlighted while the Window Manager is on
   2. **View** {% icon galaxy-eye %} a dataset by clicking on the eye icon {% icon galaxy-eye %} to view the output
      - You should see the output in a window overlayed over Galaxy
      - You can resize this window by dragging the bottom-right corner
