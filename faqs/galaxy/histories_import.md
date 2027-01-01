@@ -7,6 +7,6 @@ contributors: [bebatut]
 ---
 
 1. Open the link to the shared history
-2. Click on the *Import this history* button on the top left
+2. Click on the *Import this history* button on the top right
 3. Enter a title for the new history
 4. Click on **Copy History**
