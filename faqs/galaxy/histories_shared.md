@@ -17,4 +17,4 @@ contributors: [jennaj, garimavs]
 2. Preview the history to make sure it is the one you want
 3. Click on **Import this history** button at the top to make a copy under your own account
 
-**Note:** Shared Histories (when copied into your account or not) do count in portion toward your total account data quota usage. More details on histories shared concerning account quota usage can be found in [this link]({% link faqs/galaxy/histories_unsharing_histories.md %}).
+**Note:** Histories shared with you only count toward your quota usage once you import them. See [Quotas for datasets and histories]({% link faqs/galaxy/datasets_quotas_for_datasets_and_histories.md %}).
