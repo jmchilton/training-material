@@ -12,13 +12,12 @@ Below are three optional steps to setting private Histories, a user can make use
 
 1. Changing the privacy settings of individual dataset.
 
-   - Click on the **dataset** name for a dropdown.
-   - Clicking the '**pencil - {% icon galaxy-pencil %} icon**
-   - Move on the **Permissions** tab.
-   - On the permission tab is two input tab
-   - On the second input with a label of **access**
-   - Search for the name of the user to grant permission
-   - Click on **save permission**
+   - Click on the dataset's {% icon galaxy-pencil %} **pencil icon**
+   - Open the **Permissions** tab. It has two fields: **manage permissions** (who can change the permissions) and **access** (who can use the dataset)
+   - To make the dataset private, select only your own role (your email address) under **access**
+   - Click on **Save**
+
+   To share the dataset with other people, share its history instead: see [Sharing your History]({% link faqs/galaxy/histories_sharing.md %}).
 
    ![gif of the process described above, in Galaxy](https://galaxyproject.org/learn/privacy-features/set-perm.gif)
 
