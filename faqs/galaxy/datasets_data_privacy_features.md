@@ -19,8 +19,6 @@ Below are three optional steps to setting private Histories, a user can make use
 
    To share the dataset with other people, share its history instead: see [Sharing your History]({% link faqs/galaxy/histories_sharing.md %}).
 
-   ![gif of the process described above, in Galaxy](https://galaxyproject.org/learn/privacy-features/set-perm.gif)
-
    *Note*: Adding additional roles to the 'access' permission along with your "private role" does not do what you may expect. Since roles are always logically added together, only you will be able to access the dataset, since only you are a member of your "private role".
 
 2. Make all datasets in the current history private.
@@ -29,14 +27,10 @@ Below are three optional steps to setting private Histories, a user can make use
    - Open the **Make Private** tab and click **Make History Private**
    - This also sets the default settings for all new datasets in this history to private.
 
-   ![gif of the process described above, in Galaxy](https://galaxyproject.org/learn/privacy-features/this-hist-priv-perm.gif)
-
 3. Set the default privacy settings for new histories
 
    - Go to **Top bar -> *your username* -> Preferences -> Set Dataset Permissions for New Histories**
    - Turn **Make new datasets private** on or off. The change is saved immediately
    - To choose the roles yourself, click **Show advanced options.**, select them, and click **Save Permissions**
-
-   ![gif of the process described above, in Galaxy](https://galaxyproject.org/learn/privacy-features/new-hist-perm.gif)
 
    *Note*: Changes made here will only affect histories created after these settings have been stored.
