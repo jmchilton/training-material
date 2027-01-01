@@ -13,8 +13,8 @@ From the terminal window on your computer, you can use **wget** or **curl**.
 3. Once you have the link, use any of the following commands:   
    - For **wget**
    >**``wget '<link>'``   
-   > `` wget -O '<link>'``  
-   > ``wget -O --no-check-certificate '<link>'  # ignore SSL certificate warnings``   
+   > ``wget -O outfile '<link>'``  
+   > ``wget -O outfile --no-check-certificate '<link>'  # ignore SSL certificate warnings``   
    > ``wget -c '<link>' # continue an interrupted download``**   
    - For **curl**
    > **``curl -o outfile '<link>' ``  
