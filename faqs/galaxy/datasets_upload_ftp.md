@@ -15,7 +15,7 @@ interface is too tedious, the
 
 To upload files via FTP, please
 
-1. Check that your Galaxy supports FTP upload and look up the FTP settings.
+1. Check that your Galaxy supports FTP upload and look up the FTP settings. Galaxy shows them when you open the **FTP Directory** (steps 5-7).
 
 2. Make sure to have an FTP client installed
 
@@ -31,6 +31,7 @@ To upload files via FTP, please
     The FTP transfer will start. We need to wait until they are done.
 
 5. Open the Upload menu on the Galaxy server
-6. Click on **Choose FTP file** on the bottom
-7. Select files to import into the history
-8. Click on **Start**
+6. Click on **Choose Remote Files** (**Choose from repository** before Galaxy 26.2)
+7. Open **FTP Directory** and select the files to import into the history
+8. Click on **Add Selected Files** (**Select** before Galaxy 26.2)
+9. Click on **Start**
