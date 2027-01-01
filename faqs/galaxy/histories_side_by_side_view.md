@@ -1,13 +1,13 @@
 ---
 title: View histories side-by-side
-description: This FAQ demonstrates how to view histories side-by-sde
+description: This FAQ demonstrates how to view histories side-by-side
 area: histories
 box_type: tip
 layout: faq
 contributors: [nekrut]
 ---
 
-You can view multiple Galaxy histories at once. This allows to better understand your analyses and also makes it possible to drag datasets between histories. This is called "**History multiview**". The multiview can be enabled either view History menu or via the Activity Bar:
+You can view multiple Galaxy histories at once. This allows to better understand your analyses and also makes it possible to drag datasets between histories. This is called "**History multiview**". The multiview can be enabled either via the History menu or via the Activity Bar:
 
 1. **Option 1:** Enabling Multiview via History menu is done by first clicking on the {% icon galaxy-history-options %} "**History options**" drop-down and selecting {% icon galaxy-multihistory %} "**Show Histories Side-by-Side option**":
 
