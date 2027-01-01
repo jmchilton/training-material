@@ -22,5 +22,5 @@ As an alternative to uploading the data from a URL or your computer, the files m
 6. Click on {% if include.collection_type %}**Continue**{% else %}**Import**{% endif %}
 {% if include.collection_type %}
 7. In the next dialog, give a suitable **Name**{% if include.collection_name %}, like `{{ include.collection_name }}`,{% endif %} to the new collection
-8. Click on **Create collection**
+8. Click on **Create {{ include.collection_type | downcase }}**
 {% endif %}
