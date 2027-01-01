@@ -7,7 +7,7 @@ contributors: [jennaj, Melkeb]
 ---
 
 
-- To review all active Datasets in your account, go to **User > Datasets**.
+- To review all active Datasets in your account, click **Datasets** in the **Activity Bar** (on the left).
 
 Notes:
 - Logging out of Galaxy while the Upload tool is still loading data can cause uploads to abort. This is most likely to occur when a dataset is loaded by browsing local files.

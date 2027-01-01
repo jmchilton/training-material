@@ -35,8 +35,7 @@ There 3 ways to copy datasets between histories
 
 3. From the target history
 
-    1. Click on **User** in the top bar
-    2. Click on **Datasets**
-    3. Search for the dataset to copy
-    4. Click on its name
-    5. Click on **Copy to current History**
+    1. Click on **Datasets** in the **Activity Bar** (on the left)
+    2. Search for the dataset to copy
+    3. Click on its name
+    4. Click on **Copy to current History**
