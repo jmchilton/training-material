@@ -16,7 +16,7 @@ contributors: [shiltemann, hexylena, pavanvidem]
 
   ![collection building wizard flat list]({% link topics/galaxy-interface/images/flat_list_selector.png %}){:width="15%"}
 
-* Double clcik on the file names to edit. For example, remove file extensions or common prefix/suffixes to cleanup the names.
+* Click a name to edit it, for example to remove a common prefix or suffix. File extensions are removed by default.
 
   ![edit and build a list collection]({% link topics/galaxy-interface/images/flat_list_edit.png %}){:width="15%"}
 
