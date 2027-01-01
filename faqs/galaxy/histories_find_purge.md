@@ -6,10 +6,9 @@ layout: faq
 contributors: [jennaj, samanthaanjei, annefou]
 ---
 1. Login to your Galaxy account.
-2. On the top navigation bar Click on **User**. 
-3. On the drop down menu that appears Click on **Histories**.
-4. Click on **Advanced Search**, additional fields will be displayed. 
-5. Next to the **Status** field, click **All**, a list of all histories will be displayed.
-6. Check the box next to **Name** in the displayed list to select all histories.
-7. Click **Delete Permanently** to purge all histories.
-8. A pop up dialogue box will appear letting you know history contents will be removed and cannot be undone, then click **OK** to confirm.
+2. Click **Histories** in the **Activity Bar** (on the left).
+3. Click **Select all** above the list to select all the histories on the page.
+4. Click **Purge** at the bottom of the list.
+5. A pop up dialogue box will ask you to confirm. Purging cannot be undone. Click **Purge histories** to confirm.
+6. If you have more than one page of histories, repeat steps 3-5 until the list is empty.
+7. To also purge histories you deleted earlier, click **Show deleted** above the list, then repeat steps 3-6.
