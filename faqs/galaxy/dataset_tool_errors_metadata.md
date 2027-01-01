@@ -23,4 +23,5 @@ Click on the dataset's pencil icon {% icon galaxy-pencil %} to reach the _Edit A
 - **Directly reset metadata**
   - Find the tab for the metadata you want to change, make the change, and save.
 - **Autodetect metadata**
-  - Click on the _Auto-detect button_. The dataset will turn yellow in the history while the job is processing.
+  - On the **Attributes** tab, click on the **Auto-detect** button. The dataset will turn yellow in the history while the job is processing.
+  - If the datatype itself is wrong, [redetect the datatype]({% link faqs/galaxy/datasets_detect_datatype.md %}) on the **Datatypes** tab instead.
