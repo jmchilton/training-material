@@ -1,6 +1,6 @@
 ---
 title: Top level history controls
-description: Description of three history buttons for creating a new histiory, switching histories, and opening history options dropdown
+description: Description of three history buttons for creating a new history, switching histories, and opening history options dropdown
 area: histories
 box_type: tip
 layout: faq
