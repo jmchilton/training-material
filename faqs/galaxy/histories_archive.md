@@ -11,4 +11,4 @@ contributors: [nomadscientist]
 2. Select {% icon galaxy-history-archive %} **Archive History**
 3. Select the **Archive history** button
 
-Your history is now archived! To find it again, you will need to go to **Data** → **Histories** → **Archived Histories**.
+Your history is now archived! To find it again, click **Histories** in the **Activity Bar** (on the left) and open the **Archived Histories** tab.
