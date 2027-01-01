@@ -35,7 +35,7 @@ Note: If the quality score line is named like "+ERR" instead (or other valid opt
 
 Note: The solution does NOT use the **FASTQ Splitter** tool. The data to be manipulated are interlaced sequences. This is different in format from data that are joined into a single sequence.
 
-- Use the Manipulate FASTQ settings to produce a dataset that contains the `/1` reads**
+- Use the Manipulate FASTQ settings to produce a dataset that contains the `/1` reads
 
   *Match Reads*
 
@@ -48,7 +48,7 @@ Note: The solution does NOT use the **FASTQ Splitter** tool. The data to be mani
     - Manipulate Reads by `Miscellaneous Actions`
     - Miscellaneous Manipulation Type `Remove Read`
 
-- Use these Manipulate FASTQ settings to produce a dataset that contains the `/2` reads**
+- Use these Manipulate FASTQ settings to produce a dataset that contains the `/2` reads
 
   - Exact same settings as above except for this change: Match by `.+/1`
 
@@ -61,9 +61,11 @@ Note: The solution does NOT use the **FASTQ Splitter** tool. The data to be mani
 
 - If your data has differently formatted sequence identifiers, the "Match by" expression from *Solution 2* above can be modified to suit your identifiers.
 
-Alternative identifiers such as:
+For example, for identifiers such as:
 
 ```
 @M00946:180:000000000-ANFB2:1:1107:14919:14410 1:N:0:1
 @M00946:180:000000000-ANFB2:1:1107:14919:14410 2:N:0:1
 ```
+
+Match by `.+ 2:.+` to produce the forward (`1:`) reads, and by `.+ 1:.+` to produce the reverse (`2:`) reads.
