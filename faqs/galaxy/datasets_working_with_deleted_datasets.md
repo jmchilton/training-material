@@ -12,7 +12,7 @@ Deleted datasets and histories can be recovered by users as they are retained in
     1. Click on the name to expand it.
     2. If it is only deleted, but not permanently deleted, you'll see a message with links to recover or to purge.
         - Click on _Undelete_ it to recover the dataset, making it active and accessible to tools again.
-        - Click on _Permanently remove it from disk_ to purge the dataset and remove it from the account quota calculation.
+        - To purge the dataset and remove it from the account quota calculation, click **Select Items** (the checkbox icon) at the top of the History panel, check the dataset, click **n of N selected**, and choose **Delete (permanently)**.
 
 - To review or adjust multiple datasets in batch:
     1. Click on the checked box icon {% icon galaxy-selector %} near the top left of the history panel (Select Items) to switch into "Operations on Multiple Datasets" mode.
