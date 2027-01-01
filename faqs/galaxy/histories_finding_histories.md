@@ -10,7 +10,7 @@ contributors: [jennaj, Melkeb, shiltemann]
 1. To review all histories in your account, go to **Histories** {% icon galaxy-histories-activity %} in the **Activity Bar** (on the left).
 2. There you will find **4 tabs** with histories:
    - My Histories
-   - Historires Shared with Me
+   - Histories Shared with Me
    - Public Histories
    - Archived Histories
 3. At the top of each tab is a **search bar**
